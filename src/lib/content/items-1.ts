@@ -508,7 +508,7 @@ export const ITEMS_1: ItemPublic[] = [
     familyId: "fam-f-slope",
     skillId: "sk-f-slope",
     lessonId: "f-slope",
-    stem: "Average rate of $V$ on $[1,4]$ is",
+    stem: "The average rate of change of $V$ on $[1,4]$ is",
     type: "mcq",
     choices: [
       { id: "a", text: "$V(4)-V(1)$" },

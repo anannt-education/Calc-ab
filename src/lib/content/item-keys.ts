@@ -264,8 +264,8 @@ export const ITEM_KEYS: Record<string, ResponseRule> = {
   "u7-sp-e1": { kind: "choice", correctChoiceId: "b", explanation: "Logistic models are BC-optional." },
   "u8-an-c1": {
     kind: "numeric",
-    numeric: { value: -4.5, tolerance: 0.01 },
-    explanation: "$\\int_0^3(t-2)\\,dt=[t^2/2-2t]_0^3=4.5-6=-4.5$.",
+    numeric: { value: -1.5, tolerance: 0.01 },
+    explanation: "$\\int_0^3(t-2)\\,dt=[t^2/2-2t]_0^3=4.5-6=-1.5$.",
   },
   "u8-an-i1": {
     kind: "numeric",

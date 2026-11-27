@@ -268,12 +268,12 @@ export const LESSONS_B: LessonVersion[] = [
     workedExample: {
       prompt: "$v(t)=t-2$ on $[0,3]$. Find net displacement and total distance.",
       reasoning: [
-        "Net: $\\int_0^3(t-2)\\,dt=\\frac{3}{2}-6=-4.5$.",
+        "Net: $\\int_0^3(t-2)\\,dt=\\frac{9}{2}-6=-1.5$.",
         "Split at $t=2$: $\\int_0^2(2-t)\\,dt+\\int_2^3(t-2)\\,dt=2+0.5=2.5$.",
       ],
-      conclusion: "Net $-4.5$, total distance $2.5$.",
+      conclusion: "Net $-1.5$, total distance $2.5$.",
     },
-    nonExample: "Reporting $4.5$ as displacement because distance “cannot be negative.” Displacement can be negative.",
+    nonExample: "Reporting $1.5$ as displacement because distance “cannot be negative.” Displacement can be negative.",
     errorClinic: "Using a single integral of $v$ when the question asked how far the particle travelled.",
     activity: {
       id: "act-avg",
