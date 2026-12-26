@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useLessonAnswer } from "@/lib/use-lesson-answer";
 import { Button } from "@/components/ui/button";
 import { MathText } from "./MathText";
 
@@ -9,8 +9,8 @@ function A(x: number) {
 }
 
 export function FtcLab() {
-  const [predicted, setPredicted] = useState<"up" | "down" | null>(null);
-  const [revealed, setRevealed] = useState(false);
+  const [predicted, setPredicted] = useLessonAnswer<"up" | "down" | null>("ftc" + ":predicted", null);
+  const [revealed, setRevealed] = useLessonAnswer("ftc" + ":revealed", false);
 
   return (
     <figure className="rounded-xl border bg-card p-4">
