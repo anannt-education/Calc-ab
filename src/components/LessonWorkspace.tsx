@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useLessonAnswer } from "@/lib/use-lesson-answer";
+import { useEffect } from "react";
 import Link from "next/link";
 import { PracticeItem } from "@/components/PracticeItem";
 import { useStudent } from "@/components/StudentProvider";
@@ -13,7 +14,7 @@ import { LESSON_2_ID, studyStartUrl } from "@/lib/gate";
 export function LessonWorkspace({ id }: { id: string }) {
   const lesson = LESSON_BY_ID[id];
   const { state, openLesson, markLesson, recordAttempt, addMistake, log, setState } = useStudent();
-  const [phase, setPhase] = useState<"study" | "practice" | "independent">("study");
+  const [phase, setPhase] = useLessonAnswer<"study" | "practice" | "independent">(id + ":phase", "study");
   const progress = state.lessonProgress[id];
 
   useEffect(() => {

@@ -1,5 +1,6 @@
 "use client";
 
+import { useLessonAnswer } from "@/lib/use-lesson-answer";
 import { useState } from "react";
 import type { Confidence, ItemPublic } from "@/lib/types";
 import { Button } from "@/components/ui/button";
@@ -46,10 +47,10 @@ export function PracticeItem({
   }) => void;
   onReport?: (note: string) => void;
 }) {
-  const [answer, setAnswer] = useState("");
+  const [answer, setAnswer] = useLessonAnswer(item.id + ":answer", "");
   const [confidence, setConfidence] = useState<Confidence>("medium");
   const [calc, setCalc] = useState(item.calculator === "required");
-  const [scratch, setScratch] = useState("");
+  const [scratch, setScratch] = useLessonAnswer(item.id + ":scratch", "");
   const [notLearned, setNotLearned] = useState(false);
   const [pending, setPending] = useState(false);
   const [result, setResult] = useState<MarkResult | null>(null);
